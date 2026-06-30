@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Status</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        {{if eq .PaymentStatus "paid"}}
+            <h1 class="status success">Payment Successful</h1>
+            <p>Thank you, {{.Name}}. Your registration is confirmed.</p>
+            <table>
+                <tr><td>Ticket Number</td><td>{{.TicketNumber}}</td></tr>
+                <tr><td>Seat Number</td><td>{{.SeatNumber}}</td></tr>
+                <tr><td>Email</td><td>{{.Email}}</td></tr>
+            </table>
+
+        {{else if eq .PaymentStatus "failed"}}
+            <h1 class="status failed">Payment Failed</h1>
+            <p>Sorry {{.Name}}, your payment could not be confirmed.</p>
+            <p>Ticket {{.TicketNumber}} is unpaid. Please try registering again.</p>
+
+        {{else}}
+            <h1 class="status pending">Payment Pending</h1>
+            <p>We're still confirming your payment, {{.Name}}.</p>
+            <p>Ticket Number: {{.TicketNumber}}</p>
+        {{end}}
+    </div>
+</body>
+</html>
