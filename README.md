@@ -4,7 +4,7 @@ A full-stack web application built in Go that allows users to register for a pro
 
 ---
 
-## What You Built
+## What i Built
 
 A complete registration and payment system with the following flow:
 
@@ -55,7 +55,7 @@ program-registration/
 
 ---
 
-## Key Concepts You Learned
+## Key Concepts i Learned
 
 ### Go Web Development
 - **HTTP handlers** — functions that receive requests and write responses using `net/http`.
@@ -305,3 +305,17 @@ This project was built step by step, in this order:
 10. Tested the payment flow locally using Paystack test cards.
 11. Set up ngrok for temporary public URL testing across devices.
 12. Deployed permanently to Railway — connected GitHub, installed Railway GitHub App, generated domain, set environment variables, went live.
+
+___________________________________________________________________________________
+
+Author
+
+Built by Solomon Adanu — self-taught software engineer and graphic designer based in Lagos, Nigeria.
+
+
+GitHub: github.com/soadanu
+Stack: Go, HTML/CSS, Figma,
+Background: AI data annotation, Learn2Earn fellowship, independent software development
+
+
+This project was built from scratch as part of a hands-on learning journey through Go web development — covering HTTP servers, payment integration, concurrency, deployment, and real-world security practices.
