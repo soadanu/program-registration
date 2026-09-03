@@ -12,7 +12,7 @@ import (
 
 var templates = template.Must(template.ParseGlob("templates/*.html"))
 
-// ShowRegisterForm renders the registration page.
+// ShowRegisterForm renders the registration page..............nnn
 func ShowRegisterForm(w http.ResponseWriter, r *http.Request) {
 	if r.Method != http.MethodGet {
 		http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
